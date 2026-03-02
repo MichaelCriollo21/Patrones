@@ -1,0 +1,14 @@
+C:\Users\User\Documents\GitHub\Patrones 1\Patrones\Patrones\bin\Debug\net8.0\Patrones.exe
+C:\Users\User\Documents\GitHub\Patrones 1\Patrones\Patrones\bin\Debug\net8.0\Patrones.deps.json
+C:\Users\User\Documents\GitHub\Patrones 1\Patrones\Patrones\bin\Debug\net8.0\Patrones.runtimeconfig.json
+C:\Users\User\Documents\GitHub\Patrones 1\Patrones\Patrones\bin\Debug\net8.0\Patrones.dll
+C:\Users\User\Documents\GitHub\Patrones 1\Patrones\Patrones\bin\Debug\net8.0\Patrones.pdb
+C:\Users\User\Documents\GitHub\Patrones 1\Patrones\Patrones\obj\Debug\net8.0\Patrones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\GitHub\Patrones 1\Patrones\Patrones\obj\Debug\net8.0\Patrones.AssemblyInfoInputs.cache
+C:\Users\User\Documents\GitHub\Patrones 1\Patrones\Patrones\obj\Debug\net8.0\Patrones.AssemblyInfo.cs
+C:\Users\User\Documents\GitHub\Patrones 1\Patrones\Patrones\obj\Debug\net8.0\Patrones.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\GitHub\Patrones 1\Patrones\Patrones\obj\Debug\net8.0\Patrones.dll
+C:\Users\User\Documents\GitHub\Patrones 1\Patrones\Patrones\obj\Debug\net8.0\refint\Patrones.dll
+C:\Users\User\Documents\GitHub\Patrones 1\Patrones\Patrones\obj\Debug\net8.0\Patrones.pdb
+C:\Users\User\Documents\GitHub\Patrones 1\Patrones\Patrones\obj\Debug\net8.0\Patrones.genruntimeconfig.cache
+C:\Users\User\Documents\GitHub\Patrones 1\Patrones\Patrones\obj\Debug\net8.0\ref\Patrones.dll

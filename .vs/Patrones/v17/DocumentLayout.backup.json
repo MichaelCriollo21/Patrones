@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Documents\\GitHub\\Patrones 1\\Patrones\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{87289615-4553-4F71-9F00-2D2E416ABCBA}|Patrones\\Patrones.csproj|c:\\users\\user\\documents\\github\\patrones 1\\patrones\\patrones\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87289615-4553-4F71-9F00-2D2E416ABCBA}|Patrones\\Patrones.csproj|solutionrelative:patrones\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87289615-4553-4F71-9F00-2D2E416ABCBA}|Patrones\\Patrones.csproj|c:\\users\\user\\documents\\github\\patrones 1\\patrones\\patrones\\patrones\\class\\vueloobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87289615-4553-4F71-9F00-2D2E416ABCBA}|Patrones\\Patrones.csproj|solutionrelative:patrones\\patrones\\class\\vueloobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87289615-4553-4F71-9F00-2D2E416ABCBA}|Patrones\\Patrones.csproj|c:\\users\\user\\documents\\github\\patrones 1\\patrones\\patrones\\class\\pasajero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87289615-4553-4F71-9F00-2D2E416ABCBA}|Patrones\\Patrones.csproj|solutionrelative:patrones\\class\\pasajero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87289615-4553-4F71-9F00-2D2E416ABCBA}|Patrones\\Patrones.csproj|c:\\users\\user\\documents\\github\\patrones 1\\patrones\\patrones\\patrones\\class\\loggersingleton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87289615-4553-4F71-9F00-2D2E416ABCBA}|Patrones\\Patrones.csproj|solutionrelative:patrones\\patrones\\class\\loggersingleton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87289615-4553-4F71-9F00-2D2E416ABCBA}|Patrones\\Patrones.csproj|c:\\users\\user\\documents\\github\\patrones 1\\patrones\\patrones\\context\\checkincontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87289615-4553-4F71-9F00-2D2E416ABCBA}|Patrones\\Patrones.csproj|solutionrelative:patrones\\context\\checkincontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87289615-4553-4F71-9F00-2D2E416ABCBA}|Patrones\\Patrones.csproj|c:\\users\\user\\documents\\github\\patrones 1\\patrones\\patrones\\patrones\\class\\checkinstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87289615-4553-4F71-9F00-2D2E416ABCBA}|Patrones\\Patrones.csproj|solutionrelative:patrones\\patrones\\class\\checkinstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87289615-4553-4F71-9F00-2D2E416ABCBA}|Patrones\\Patrones.csproj|c:\\users\\user\\documents\\github\\patrones 1\\patrones\\patrones\\patrones\\interface\\icheckinstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87289615-4553-4F71-9F00-2D2E416ABCBA}|Patrones\\Patrones.csproj|solutionrelative:patrones\\patrones\\interface\\icheckinstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87289615-4553-4F71-9F00-2D2E416ABCBA}|Patrones\\Patrones.csproj|c:\\users\\user\\documents\\github\\patrones 1\\patrones\\patrones\\patrones\\interface\\iobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87289615-4553-4F71-9F00-2D2E416ABCBA}|Patrones\\Patrones.csproj|solutionrelative:patrones\\patrones\\interface\\iobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87289615-4553-4F71-9F00-2D2E416ABCBA}|Patrones\\Patrones.csproj|c:\\users\\user\\documents\\github\\patrones 1\\patrones\\patrones\\patrones\\interface\\ivueloobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87289615-4553-4F71-9F00-2D2E416ABCBA}|Patrones\\Patrones.csproj|solutionrelative:patrones\\patrones\\interface\\ivueloobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pasajero.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\Patrones 1\\Patrones\\Patrones\\Class\\Pasajero.cs",
+              "RelativeDocumentMoniker": "Patrones\\Class\\Pasajero.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\Patrones 1\\Patrones\\Patrones\\Class\\Pasajero.cs",
+              "RelativeToolTip": "Patrones\\Class\\Pasajero.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T02:27:42.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VueloObserver.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\Patrones 1\\Patrones\\Patrones\\Patrones\\Class\\VueloObserver.cs",
+              "RelativeDocumentMoniker": "Patrones\\Patrones\\Class\\VueloObserver.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\Patrones 1\\Patrones\\Patrones\\Patrones\\Class\\VueloObserver.cs",
+              "RelativeToolTip": "Patrones\\Patrones\\Class\\VueloObserver.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T02:26:27.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IVueloObserver.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\Patrones 1\\Patrones\\Patrones\\Patrones\\Interface\\IVueloObserver.cs",
+              "RelativeDocumentMoniker": "Patrones\\Patrones\\Interface\\IVueloObserver.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\Patrones 1\\Patrones\\Patrones\\Patrones\\Interface\\IVueloObserver.cs",
+              "RelativeToolTip": "Patrones\\Patrones\\Interface\\IVueloObserver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T02:26:20.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IObserver.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\Patrones 1\\Patrones\\Patrones\\Patrones\\Interface\\IObserver.cs",
+              "RelativeDocumentMoniker": "Patrones\\Patrones\\Interface\\IObserver.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\Patrones 1\\Patrones\\Patrones\\Patrones\\Interface\\IObserver.cs",
+              "RelativeToolTip": "Patrones\\Patrones\\Interface\\IObserver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T02:24:15.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoggerSingleton.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\Patrones 1\\Patrones\\Patrones\\Patrones\\Class\\LoggerSingleton.cs",
+              "RelativeDocumentMoniker": "Patrones\\Patrones\\Class\\LoggerSingleton.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\Patrones 1\\Patrones\\Patrones\\Patrones\\Class\\LoggerSingleton.cs",
+              "RelativeToolTip": "Patrones\\Patrones\\Class\\LoggerSingleton.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T02:23:28.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CheckInContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\Patrones 1\\Patrones\\Patrones\\Context\\CheckInContext.cs",
+              "RelativeDocumentMoniker": "Patrones\\Context\\CheckInContext.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\Patrones 1\\Patrones\\Patrones\\Context\\CheckInContext.cs",
+              "RelativeToolTip": "Patrones\\Context\\CheckInContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T02:22:49.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CheckInStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\Patrones 1\\Patrones\\Patrones\\Patrones\\Class\\CheckInStrategy.cs",
+              "RelativeDocumentMoniker": "Patrones\\Patrones\\Class\\CheckInStrategy.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\Patrones 1\\Patrones\\Patrones\\Patrones\\Class\\CheckInStrategy.cs",
+              "RelativeToolTip": "Patrones\\Patrones\\Class\\CheckInStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T02:21:56.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ICheckInStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\Patrones 1\\Patrones\\Patrones\\Patrones\\Interface\\ICheckInStrategy.cs",
+              "RelativeDocumentMoniker": "Patrones\\Patrones\\Interface\\ICheckInStrategy.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\Patrones 1\\Patrones\\Patrones\\Patrones\\Interface\\ICheckInStrategy.cs",
+              "RelativeToolTip": "Patrones\\Patrones\\Interface\\ICheckInStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T02:20:40.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\Patrones 1\\Patrones\\Patrones\\Program.cs",
+              "RelativeDocumentMoniker": "Patrones\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\Patrones 1\\Patrones\\Patrones\\Program.cs",
+              "RelativeToolTip": "Patrones\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T02:19:44.646Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
